@@ -1,0 +1,4 @@
+{
+  "extends": "@fundamentals/typescript-config/node.json",
+  "include": ["src", "tests"]
+}

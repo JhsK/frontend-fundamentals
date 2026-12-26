@@ -1,0 +1,4 @@
+{
+  "extends": "@fundamentals/typescript-config/node.json",
+  "include": ["*.config.ts", "e2e", "apps/*/e2e", "*/*/vite.config.ts", "*/*/vitest.config.ts"]
+}

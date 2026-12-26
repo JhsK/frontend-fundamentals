@@ -1,0 +1,41 @@
+{
+  "name": "frontend-fundamentals",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=26.0.0"
+  },
+  "scripts": {
+    "dev:worker": "pnpm --filter @fundamentals/worker-playground dev",
+    "dev:event-loop": "pnpm --filter @fundamentals/event-loop-playground dev",
+    "dev:memory": "pnpm --filter @fundamentals/memory-playground dev",
+    "dev:network": "pnpm --parallel --filter @fundamentals/network-playground --filter @fundamentals/network-server dev",
+    "dev:sse": "pnpm --parallel --filter @fundamentals/sse-playground --filter @fundamentals/sse-server dev",
+    "dev:cache": "pnpm --parallel --filter @fundamentals/cache-playground --filter @fundamentals/cache-server dev",
+    "dev:rendering": "pnpm --filter @fundamentals/rendering-playground dev",
+    "dev:performance": "pnpm --filter @fundamentals/performance-playground dev",
+    "dev:react": "pnpm --filter @fundamentals/react-playground dev",
+    "dev:rsc": "pnpm --filter @fundamentals/rsc-playground dev",
+    "build": "pnpm --recursive --if-present run build",
+    "lint": "eslint . --max-warnings 0",
+    "lint:fix": "eslint . --fix --max-warnings 0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc && pnpm --filter \"./{apps,packages,servers,experiments}/*\" --if-present run typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@fundamentals/eslint-config": "workspace:*",
+    "@fundamentals/typescript-config": "workspace:*",
+    "@playwright/test": "catalog:",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "prettier": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

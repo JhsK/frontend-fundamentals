@@ -1,0 +1,12 @@
+{
+  "name": "@fundamentals/v8",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node",
+    "bytecode": "node --print-bytecode",
+    "trace:opt": "node --trace-opt",
+    "trace:deopt": "node --trace-deopt"
+  }
+}

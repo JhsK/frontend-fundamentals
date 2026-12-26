@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>rendering-playground</title>
+  </head>
+  <body>
+    <header>
+      <p>08주차</p>
+      <h1>브라우저 렌더링</h1>
+      <p>Layout Thrashing을 재현하고 렌더링 비용을 분석합니다.</p>
+    </header>
+    <main>
+      <section aria-labelledby="controls-heading">
+        <h2 id="controls-heading">실험 조작</h2>
+        <div id="controls"></div>
+      </section>
+      <section aria-labelledby="result-heading">
+        <h2 id="result-heading">실험 결과</h2>
+        <output id="result">아직 실행한 실험이 없습니다.</output>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
