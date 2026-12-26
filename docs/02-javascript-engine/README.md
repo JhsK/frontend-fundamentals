@@ -13,6 +13,10 @@
 - [ ] 객체의 내부 표현
 - [ ] Deoptimization
 
+## 교재
+
+- [`textbook.html`](./textbook.html): 22장 분량의 2주차 교재. GitHub에서는 소스만 보이므로 내려받거나 clone한 뒤 Chrome에서 직접 엽니다.
+
 ## 실습
 
 **AST, Bytecode, 최적화 분석**
